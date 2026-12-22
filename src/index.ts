@@ -1,12 +1,12 @@
 import express from "express";
 
 const app = express();
-const PROJECT_NAME = process.env.PROJECT_NAME || "Kubernates";
+const HOSTNAME = process.env.HOSTNAME || "Kubernates";
 app.get("/", (req, res) => {
-  res.send(`Hello, World! ${PROJECT_NAME} is running.`);
+  res.send(`Hello, World! ${HOSTNAME} is running.`);
 });
 app.get("/health", (req, res) => {
-  res.send(`Hello, World! ${PROJECT_NAME} is healthy.`);
+  res.send(`Hello, World! ${HOSTNAME} is healthy.`);
 });
 const PORT = process.env.PORT || 3000;
 
